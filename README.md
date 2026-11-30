@@ -61,7 +61,8 @@ Tools: Slack, Jupyter Notebook, MS Office, GitHub.
 ```
 ---
 
-**📄 Publications**
+### **📄 Publications**
+
 Multi-modal Emotion Temporal Environment Facial Classification to help Children with ASD, IEEE UEMCON 2025.
 Environment Emotion "Vibe" Recognition, poster, TXST Data and AI Day (2025).
 
