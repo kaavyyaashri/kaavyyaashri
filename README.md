@@ -44,7 +44,9 @@ Arduino + MEMS sensing for low-cost hands-free control, with heart-rate and temp
 
 ---
 
-### Case Studies Coming soon...
+### Case Studies 
+
+#### A case study on GPU importance in AI training
 
 
 ---
